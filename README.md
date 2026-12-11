@@ -27,6 +27,11 @@
 
 This is a starglobe!!! filled with little stars.!!!
 
+
+## How to use it?
+
+Yep, I said that, Just press the button and u get it !!!
+
 ## Dare to shake it?
 -----
 
