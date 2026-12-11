@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  text-align: center;
+  margin: 0;
+  font-family: 'cursive', sans-serif;
+  color: #ffffff;
+  background: radial-gradient(circle at top, #1b152e, #09090d);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  cursor: url("m.png") 6 2, auto;
+}
+
+header {
+  padding: 20px 15px 15px;
+}
+
+.hero {
+    padding: 3rem 1rem 1rem;
+}
+
+h1 {
+  margin: 0 0 6px;
+  color: #fffbe6;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  text-shadow: 0 0 12px rgba(255, 234, 80, 0.7), 0 0 24px rgba(168, 100, 253, 0.6);
+  font-family: 'Lucida Console', Monaco, monospace;
+}
+
+.tagline {
+  margin: 0;
+  color: #f5e642;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+}
+
+.globe-card {
+  width: 100%;
+  text-align: center;
+  background-image: linear-gradient(rgba(10, 8, 22, 0.35), rgba(10, 8, 22, 0.55)), url("bac.png");
+  background-size: cover;
+  background-position: center;
+  border-top: 2px solid #facc;
+  border-bottom: 2px solid #facc15;
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.8);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.globe {
+  width: 365px;
+  height: 260px;
+  margin: 0 auto 22px auto;
+  filter: drop-shadow (#a864fd 0px 0px 18px);
+  transition: transform 0.5s;
+}
+
+.globe:hover {
+  transform: scale(1.03);
+}
+
+.globe .scene {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#shake {
+  background: linear-gradient(135deg, #7453aa, #a3c7ff);
+  color: #ffffff;
+  border: 2px solid #facc15;
+  border-radius: 999px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+  box-shadow: 0 0 18px #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-family: cursive;
+  cursor: url("m.png") 4 2, pointer;
+}
+
+#shake:hover {
+  transform: translateY(-5px) scale(1.6);
+  box-shadow: 0 0 26px #fffc4fb5;
+}
+
+#shake:active {
+  transform: scale(0.97);
+}
+
+#message {
+  margin-top: 16px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: #1b152e;
+  border: 1px solid #facc15;
+  font-style: italic;
+  color: #fef08a;
+  font-size: 1rem;
+  text-shadow: 0 1px 4px #000000;
+}
+
+ 
+@keyframes shake {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  20% { transform: translateX(-0.6rem) rotate(-4deg); }
+  40% { transform: translateX(0.6rem) rotate(4deg); }
+  60% { transform: translateX(-0.4rem) rotate(-2deg); }
+  80% { transform: translateX(0.4rem) rotate(2deg); }
+}
+ 
+.globe.shaking {
+  animation: shake 600ms ease;
+}
+    
+
+
+
+
